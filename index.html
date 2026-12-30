@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Menütafeln Schlemmergrill</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900}
+/* Alle Animationen teilen 20 s glatt: So läuft das Video ohne sichtbaren Sprung in Schleife. */
+:root{--o:#F75618;--k:#131311;--s:#F7F5F2;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#26251f;color:var(--s);font:400 17px/1.5 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,b,.p,.n{font-family:Montserrat,Arial,sans-serif}
+.t{position:relative;width:1920px;height:1080px;background:var(--k);overflow:hidden;transform-origin:0 0;line-height:1.2}
+.t.hoch{width:1080px;height:1920px}
+.t h2{margin:0;font-weight:900;font-size:50px;line-height:1;letter-spacing:-.025em;text-transform:uppercase;color:var(--o)}
+.t h2 small{white-space:nowrap;font:500 17px Inter;letter-spacing:0;text-transform:none;color:var(--s);opacity:.8;margin-left:12px}
+.t h2::after{content:"";display:block;width:84px;height:7px;border-radius:4px;background:var(--o);margin-top:14px}
+.l{display:flex;flex-direction:column;justify-content:space-between;flex:1;margin-top:20px}
+.z{display:flex;align-items:baseline;gap:12px}
+.n{font-weight:800;font-size:33px;letter-spacing:-.01em;white-space:nowrap}
+.z i{flex:1;border-bottom:3px dotted rgba(247,245,242,.28)}
+.p{font-weight:800;font-size:36px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.p em{font:500 21px Inter;opacity:.8;margin:0 8px 0 20px}.p em:first-child{margin-left:0}
+.d{font-size:22px;opacity:.82;margin-top:1px}
+.v{display:inline-block;width:20px;height:20px;border-radius:50%;background:#3E7D4E;margin-left:12px;box-shadow:0 0 0 3px #fff}
+.f{font-size:19px;opacity:.75}
+.neben{display:none;white-space:nowrap}.zwei{margin-top:-4px}.zwei .d{white-space:nowrap}
+.sp{display:flex;flex-direction:column}
+/* Bildwechsel */
+.w>*{position:absolute;top:0;right:0;bottom:0;left:0;opacity:0;animation:20s linear infinite}
+.w5>*{animation-name:w5}.w4>*{animation-name:w4}
+@keyframes w5{0%,17%{opacity:1}20%,97%{opacity:0}100%{opacity:1}}
+@keyframes w4{0%,22%{opacity:1}25%,97%{opacity:0}100%{opacity:1}}
+.at{animation:at 10s ease-in-out infinite}
+@keyframes at{50%{transform:scale(1.025) rotate(.8deg)}}
+.pu{animation:pu 5s ease-in-out infinite}
+@keyframes pu{0%,70%,100%{transform:none}82%{transform:scale(1.06)}}
+/* Dampf */
+.da{position:absolute;pointer-events:none;overflow:visible;mix-blend-mode:screen}
+.da path{fill:none;stroke:#fff;stroke-width:15;stroke-linecap:round;filter:blur(9px);opacity:0;animation:da 5s linear infinite}
+.da path:nth-child(2){animation-delay:-1.7s}.da path:nth-child(3){animation-delay:-3.3s}
+@keyframes da{0%{opacity:0;transform:translateY(50px) scaleY(.7)}30%{opacity:.5}65%{opacity:.28}100%{opacity:0;transform:translateY(-75px) translateX(12px) scaleY(1.15)}}
+/* Links */
+#links{display:grid;grid-template-columns:650px 1fr 1fr}
+.held{position:relative;background:var(--o);color:var(--k)}
+.held .b{position:absolute;left:45px;top:150px;width:560px;height:560px;display:grid;place-items:center}
+.held .b img{max-width:560px;max-height:560px;filter:drop-shadow(0 18px 18px rgba(19,19,17,.35))}
+.held .x{position:absolute;left:46px;right:40px;bottom:56px}
+.held .x b{display:block;font-weight:900;font-size:52px;line-height:1;letter-spacing:-.025em;text-transform:uppercase;color:#fff}
+.held .x .p{font-size:84px;line-height:1;margin-top:16px;letter-spacing:-.03em}
+#links .sp{padding:56px 48px 50px}#links .sp+.sp{padding-left:0}
+/* Mitte */
+#mitte .kopf{position:absolute;left:60px;right:60px;top:46px;display:flex;justify-content:space-between;align-items:flex-start}
+#mitte h2{font-size:76px}#mitte .kopf img{height:104px}
+.fuenf{position:absolute;left:44px;right:44px;top:176px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center}
+.fuenf .b{position:relative;height:262px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.fuenf .b>img{max-width:320px;max-height:262px}
+.fuenf .n{font-size:30px;line-height:1.05;white-space:normal;height:64px;display:grid;place-items:center}.fuenf .d{height:54px;padding:0 8px;margin-top:5px}
+.fuenf .p{font-size:52px;letter-spacing:-.02em;margin-top:4px}
+.vier{position:absolute;left:60px;right:60px;top:684px;display:grid;grid-template-columns:1fr 1fr;gap:12px 70px}
+.band{position:absolute;left:0;right:0;bottom:0;background:var(--o);color:var(--k)}
+.band .m{font:900 60px/.95 Montserrat;letter-spacing:-.03em;text-transform:uppercase;color:#fff}
+.band .r{display:flex;align-items:center;gap:22px}.band .r b{font-weight:900;font-size:36px}.band .r span{font-size:25px;font-weight:500}.band .p{font-size:46px}
+#mitte .band{height:214px}#mitte .band .m{position:absolute;left:60px;top:50px}
+#mitte .zz{position:absolute;left:530px;width:790px;top:32px;display:grid;gap:4px}
+#mitte .band .r .p{margin-left:auto}
+#mitte .band .br{font-size:23px;font-weight:500;margin-top:4px}
+.band img{position:absolute}
+/* Rechts */
+#rechts{display:grid;grid-template-columns:repeat(3,1fr);gap:64px;padding:50px 60px 74px}
+#rechts .bild{position:relative;height:206px;margin-bottom:28px}
+#rechts .bild img{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;max-width:100%;max-height:206px}
+#rechts .f{position:absolute;left:60px;bottom:26px}
+#saucenq .n{font-size:28px}#saucenq .p{font-size:30px}
+/* Hochkant */
+#hochkant .kopf{position:absolute;top:0;left:0;right:0;height:226px;background:var(--o)}
+#hochkant .kopf>img{position:absolute;left:44px;top:32px;height:166px}
+#hochkant .teller{position:absolute;right:-30px;top:-96px;width:400px;height:370px}
+#hochkant .teller img{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;max-width:370px;max-height:370px;filter:drop-shadow(0 14px 14px rgba(19,19,17,.35))}
+#hochkant .kk{position:absolute;left:44px;right:44px;top:262px;bottom:228px;display:grid;grid-template:minmax(0,1fr)/1fr 1fr;gap:52px}
+#hochkant .kk>div{display:flex;flex-direction:column;justify-content:space-between}
+#hochkant h2{font-size:33px}#hochkant h2::after{height:5px;width:56px;margin-top:7px}#hochkant h2 small{font-size:15px;margin-left:10px}
+#hochkant section{flex:none}#hochkant .neben{display:block;opacity:.82}#hochkant .kurz .drunter{display:none}#hochkant .l{gap:4px;margin-top:9px}#hochkant .n{font-size:24px}#hochkant .p{font-size:25px}#hochkant .d{font-size:16px;margin-top:0;line-height:1.15}#hochkant .p em{font-size:16px;margin:0 5px 0 12px}
+#hochkant .v{width:14px;height:14px;box-shadow:0 0 0 2px #fff;margin-left:8px}#hochkant .z i{border-width:2px}
+#hochkant .band{height:206px}#hochkant .band .m{position:absolute;left:44px;top:34px;font-size:46px}
+#hochkant .zz{position:absolute;left:330px;width:480px;top:26px;display:grid;gap:8px}#hochkant .band .r{display:grid;grid-template-columns:1fr auto;gap:0 12px}#hochkant .band .r b{font-size:27px}#hochkant .band .r span{grid-row:2;font-size:19px}#hochkant .band .p{font-size:36px;grid-row:1/3;grid-column:2}
+#hochkant .f{position:absolute;left:44px;bottom:12px;font-size:16px;opacity:1;font-weight:500}
+/* Übersicht */
+main{max-width:1500px;margin:auto;padding:28px 20px 60px}
+main h1{font-weight:900;font-size:clamp(28px,4vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 6px}main p{margin:0 0 24px;max-width:65ch}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#000;padding:3px}
+.rahmen{position:relative;overflow:hidden;aspect-ratio:16/9;padding:0;border:0;background:var(--k);display:block;width:100%;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
+.rahmen:focus-visible{outline:4px solid var(--o)}
+.steht{width:min(100%,520px);margin:36px auto 0;background:#000;padding:3px}.steht .rahmen{aspect-ratio:9/16}
+.solo{cursor:none;position:fixed;top:0;right:0;bottom:0;left:0;background:#000;overflow:hidden;z-index:9}
+@media(max-width:700px){.drei{grid-template-columns:1fr}}
+</style></head><body>
+<main hidden><h1>Eure vier Menütafeln</h1><p>So hängen sie im Laden. Tippe auf eine Tafel, um sie groß zu sehen, und noch einmal, um zurückzugehen.</p>
+<div class="drei"><button class="rahmen" data-t="links" aria-label="Linke Tafel groß zeigen"></button><button class="rahmen" data-t="mitte" aria-label="Mittlere Tafel groß zeigen"></button><button class="rahmen" data-t="rechts" aria-label="Rechte Tafel groß zeigen"></button></div>
+<div class="steht"><button class="rahmen" data-t="hochkant" aria-label="Hochkant-Tafel groß zeigen"></button></div></main>
+<script>
+let M,K,roh='';
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const g=id=>Object.values(K).flatMap(k=>k.gerichte).find(x=>x.id===id);
+const pr=p=>Array.isArray(p)?p.map(([a,b])=>`<em>${e(a)}</em>${e(b)}`).join(''):e(p);
+const im=(n,k='',st='')=>`<img src="img/${n}.webp" alt="" class="${k}" style="${st}">`;
+const dampf=(s)=>`<svg class="da" viewBox="0 0 200 220" style="${s}"><path d="M50 200c-30-40 30-60 0-100s25-50 5-80"/><path d="M100 205c30-45-30-65 0-105s-25-50 0-85"/><path d="M150 200c-30-40 30-60 0-100s25-50 0-80"/></svg>`;
+const zeile=x=>{const zwei=Array.isArray(x.preis)&&x.preis.length>1&&x.info,kurz=x.info&&!zwei&&(x.name+x.info).length<32;
+ const n=`<span class="n">${e(x.name)}${x.veggie?'<span class="v"></span>':''}</span>`,p=`<span class="p">${pr(x.preis)}</span>`;
+ return zwei?`<div><div class="n">${e(x.name)}</div><div class="z zwei"><span class="d">${e(x.info)}</span><i></i>${p}</div></div>`
+ :`<div class="${kurz?'kurz':''}"><div class="z">${n}${kurz?`<span class="d neben">${e(x.info)}</span>`:''}<i></i>${p}</div>${x.info?`<div class="d drunter">${e(x.info)}</div>`:''}</div>`};
+const kat=(k,a='')=>`<h2>${e(K[k].titel)}${K[k].zusatz?`<small>${e(K[k].zusatz)}</small>`:''}</h2><div class="l" ${a}>${K[k].gerichte.map(zeile).join('')}</div>`;
+const wechsel=(l,n,f)=>l.map((x,i)=>`<div style="animation-delay:${i?i*20/n-20:0}s">${f(x)}</div>`).join('');
+const menue=()=>M.menue.map(m=>`<div class="r"><b>${e(m.name)}</b><span>${e(m.info)}</span><div class="p">${e(m.preis)}</div></div>`).join('');
+// Gerichte, die im Wechsel groß gezeigt werden: [id, Bild]
+const held=()=>[['schlemmerteller','schlemmer'],['gyrosteller','gyros'],['wings','wings'],['taxiteller','taxi'],['hendl','hendl']].filter(([i])=>g(i));
+const ab=p=>Array.isArray(p)?`<em style="font-size:34px">ab</em>${e(p[0][1])}`:e(p);
+const T={
+links:()=>{const HELD=held();return `<div class="held"><div class="w w${HELD.length}">${wechsel(HELD,HELD.length,([i,b])=>`<div class="b"><div class="at">${im(b)}</div></div><div class="x"><b>${e(g(i).name)}</b><div class="p">${ab(g(i).preis)}</div></div>`)}</div>${dampf('left:170px;top:60px;width:310px')}</div>
+<div class="sp">${kat('fleisch')}</div><div class="sp">${kat('schnitzel','style="margin-bottom:44px"')}${kat('chicken')}</div>`},
+mitte:()=>{const a=K.burger.gerichte.filter(x=>x.bild),b=K.burger.gerichte.filter(x=>!x.bild);return `<div class="kopf"><h2>Burger</h2>${im('lockup_white')}</div>
+<div class="fuenf" style="grid-template-columns:repeat(${a.length},1fr)">${a.map((x,i)=>`<div><div class="b">${im(x.bild)}${i&&i<a.length-1?dampf('left:50%;margin-left:-85px;top:-85px;width:170px'):''}</div><div class="n">${e(x.name)}</div><div class="d">${e(x.info)}</div><div class="p">${pr(x.preis)}</div></div>`).join('')}</div>
+<div class="vier">${b.map(zeile).join('')}</div>
+<div class="band"><div class="m">Mach’s zum<br>Menü</div><div class="zz">${menue()}<div class="br">${e(M.burgerExtra.text)} <b>${e(M.burgerExtra.preis)}</b></div></div><div class="pu" style="position:absolute;right:50px;top:0;width:480px;height:214px">${im('pommes','','width:330px;left:0;top:18px')}${im('cheese','','width:205px;right:0;top:12px')}</div></div>`},
+rechts:()=>`<div class="sp"><div class="bild">${im('hotdog','at')}${dampf('left:180px;top:-45px;width:170px')}</div>${kat('wurst')}</div>
+<div class="sp">${kat('salate','style="flex:none;gap:16px;margin-bottom:46px"')}${kat('saucen','id="saucenq"')}</div>
+<div class="sp"><div class="bild"><div class="w w4">${wechsel(['pommes','kroketten','pommes','potatoes'],4,b=>im(b))}</div>${dampf('left:180px;top:-45px;width:170px')}</div>${kat('beilagen','style="margin-bottom:34px"')}${kat('fisch','style="flex:none"')}</div><div class="f">${e(M.hinweis)}</div>`,
+hochkant:()=>`<div class="kk"><div>${['burger','fleisch','schnitzel','fisch'].map(k=>`<section>${kat(k)}</section>`).join('')}</div><div>${['chicken','wurst','beilagen','salate','saucen'].map(k=>`<section>${kat(k)}</section>`).join('')}</div></div>
+<div class="kopf">${im('logo_white')}<div class="teller"><div class="w w4">${wechsel(['schlemmer','gyros','taxi','jaeger'],4,b=>im(b))}</div>${dampf('left:110px;top:90px;width:180px')}</div></div>
+<div class="band"><div class="m">Mach’s<br>zum<br>Menü</div><div class="zz">${menue()}</div><div class="pu" style="position:absolute;right:20px;top:14px;width:240px;height:160px">${im('pommes','','width:235px;left:0;top:14px')}</div><div class="f">${e(M.burgerExtra.text)} ${e(M.burgerExtra.preis)} · ${e(M.hinweis)}</div></div>`};
+// Hochkant gibt es auch gedreht, falls der Bildschirm den Browser selbst nicht dreht
+const DREH={'hochkant-gedreht-rechts':90,'hochkant-gedreht-links':-90};
+function bau(name,box){
+ const t=DREH[name]?'hochkant':name,d=DREH[name]||0,b=t==='hochkant'?1080:1920,h=t==='hochkant'?1920:1080;
+ box.innerHTML=`<div class="t ${t==='hochkant'?'hoch':''}" id="${t}">${T[t]()}</div>`;
+ const el=box.firstChild,B=d?h:b,H=d?b:h,W=box.clientWidth,X=box.clientHeight,s=Math.min(W/B,X/H);
+ el.style.transform=box.classList.contains('solo')?`translate(${W/2}px,${X/2}px) scale(${s}) rotate(${d}deg) translate(${-b/2}px,${-h/2}px)`:`scale(${s})`;
+}
+function zeig(){
+ const n=location.hash.slice(1),m=document.querySelector('main'),alt=document.querySelector('.solo');
+ if(alt)alt.remove();
+ document.querySelectorAll('.rahmen').forEach(r=>{r.innerHTML=''});
+ if(T[n]||DREH[n]){m.hidden=true;const s=document.createElement('div');s.className='solo';s.onclick=()=>{location.hash='alle'};document.body.appendChild(s);bau(n,s)}
+ else{m.hidden=false;document.querySelectorAll('.rahmen').forEach(r=>bau(r.dataset.t,r))}
+}
+function nimm(txt){
+ if(txt===roh)return;
+ const neu=JSON.parse(txt);
+ if(M&&neu.layout!==M.layout){location.reload();return}
+ M=neu;K=M.kategorien;roh=txt;zeig();
+ try{localStorage.setItem('karte',txt)}catch(e){}
+}
+// Alle 2 Minuten nach neuen Preisen sehen. Ohne Internet bleibt die letzte Karte stehen.
+async function hol(){
+ try{const a=await fetch('menu.json?t='+Date.now(),{cache:'no-store'});if(a.ok)nimm(await a.text())}
+ catch(e){if(!M){try{const l=localStorage.getItem('karte');if(l)nimm(l)}catch(e2){}}}
+}
+document.querySelectorAll('.rahmen').forEach(r=>{r.onclick=()=>{location.hash=r.dataset.t}});
+addEventListener('hashchange',zeig);addEventListener('resize',()=>{if(M)zeig()});
+hol().then(()=>{document.documentElement.dataset.fertig=1});setInterval(hol,120000);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
