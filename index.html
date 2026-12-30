@@ -104,7 +104,7 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const g=id=>Object.values(K).flatMap(k=>k.gerichte).find(x=>x.id===id);
 const pr=p=>Array.isArray(p)?p.map(([a,b])=>`<em>${e(a)}</em>${e(b)}`).join(''):e(p);
 const im=(n,k='',st='')=>`<img src="img/${n}.webp" alt="" class="${k}" style="${st}">`;
-const cola=st=>`<img src="img/colaflasche.svg" alt="" style="${st}">`;
+const cola=st=>`<img src="img/flasche.webp" alt="" style="${st}">`;
 const dampf=(s)=>`<svg class="da" viewBox="0 0 200 220" style="${s}"><path d="M50 200c-30-40 30-60 0-100s25-50 5-80"/><path d="M100 205c30-45-30-65 0-105s-25-50 0-85"/><path d="M150 200c-30-40 30-60 0-100s25-50 0-80"/></svg>`;
 const zeile=x=>{const zwei=Array.isArray(x.preis)&&x.preis.length>1&&x.info,kurz=x.info&&!zwei&&(x.name+x.info).length<32;
  const n=`<span class="n">${e(x.name)}${x.veggie?'<span class="v"></span>':''}</span>`,p=`<span class="p">${pr(x.preis)}</span>`;
