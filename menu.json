@@ -1,11 +1,11 @@
 {
-  "layout": 4,
+  "layout": 5,
   "stand": "30.12.2026",
   "hinweis": "Alle Preise in Euro. Allergene und Zusatzstoffe auf Anfrage.",
   "burgerExtra": { "text": "Burger auch mit Brioche-Bun erhältlich", "preis": "+1,00" },
   "menue": [
-    { "name": "Mini", "info": "kleine Beilage + Softdrink + Sauce", "preis": "+4,50" },
-    { "name": "Maxi", "info": "große Beilage + Softdrink + Sauce", "preis": "+6,00" }
+    { "name": "Mini", "info": "kleine Beilage + Softdrink 0,33 l + Sauce", "preis": "+4,50" },
+    { "name": "Maxi", "info": "große Beilage + Softdrink 0,33 l + Sauce", "preis": "+6,00" }
   ],
   "kategorien": {
     "burger": { "titel": "Burger", "gerichte": [
