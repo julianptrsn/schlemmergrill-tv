@@ -1,8 +1,9 @@
 {
-  "layout": 8,
+  "layout": 9,
   "stand": "01.01.2027",
   "hinweis": "Alle Preise in Euro. Allergene und Zusatzstoffe auf Anfrage.",
   "burgerExtra": { "text": "Burger auch mit Brioche-Bun erhältlich", "preis": "+1,00" },
+  "menueSauce": { "text": "Ketchup, Mayo, Remoulade inklusive · Premium-Saucen", "preis": "+1,00" },
   "menue": [
     { "name": "Mini", "info": "kleine Beilage + Softdrink 0,33 l + Sauce", "preis": "+4,50" },
     { "name": "Maxi", "info": "große Beilage + Softdrink 0,33 l + Sauce", "preis": "+6,00" }

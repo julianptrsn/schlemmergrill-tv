@@ -62,9 +62,9 @@ h1,h2,b,.p,.n{font-family:Montserrat,Arial,sans-serif}
 .band .m{font:900 60px/.95 Montserrat;letter-spacing:-.03em;text-transform:uppercase;color:#fff}
 .band .r{display:flex;align-items:center;gap:22px}.band .r b{font-weight:900;font-size:36px}.band .r span{font-size:25px;font-weight:500}.band .p{font-size:46px}
 #mitte .band{height:214px}#mitte .band .m{position:absolute;left:60px;top:50px}
-#mitte .zz{position:absolute;left:530px;width:790px;top:32px;display:grid;gap:4px}
+#mitte .zz{position:absolute;left:530px;width:790px;top:18px;display:grid;gap:0}#mitte .band .r{height:54px}
 #mitte .band .r .p{margin-left:auto}
-#mitte .band .br{font-size:23px;font-weight:500;margin-top:4px}
+#mitte .band .br{font-size:23px;line-height:30px;font-weight:500;margin-top:3px}
 .band img{position:absolute}
 /* Menü-Bild: Beilage + Getränk + Dip */
 .kombi{position:absolute;right:44px;top:0;width:520px;height:214px;display:flex;align-items:center;justify-content:space-between}
@@ -88,7 +88,7 @@ h1,h2,b,.p,.n{font-family:Montserrat,Arial,sans-serif}
 #hochkant .v{width:14px;height:14px;box-shadow:0 0 0 2px #fff;margin-left:8px}#hochkant .z i{border-width:2px}
 #hochkant .band{height:206px}#hochkant .band .m{position:absolute;left:44px;top:34px;font-size:46px}
 #hochkant .kombi{right:22px;top:6px;width:286px;height:160px}#hochkant .kombi b{font-size:34px}#hochkant .kombi img:nth-of-type(1){height:148px}#hochkant .kombi img:nth-of-type(2){height:76px}#hochkant .kombi img:nth-of-type(3){height:54px}
-#hochkant .zz{position:absolute;left:262px;width:492px;top:26px;display:grid;gap:8px}#hochkant .band .r{display:grid;grid-template-columns:1fr auto;gap:0 12px}#hochkant .band .r b{font-size:27px}#hochkant .band .r span{grid-row:2;font-size:19px}#hochkant .band .p{font-size:36px;grid-row:1/3;grid-column:2}
+#hochkant .zz .br{font-size:16.5px;font-weight:500;white-space:nowrap}#hochkant .zz{position:absolute;left:262px;width:492px;top:18px;display:grid;gap:7px}#hochkant .band .r{display:grid;grid-template-columns:1fr auto;gap:0 12px}#hochkant .band .r b{font-size:27px}#hochkant .band .r span{grid-row:2;font-size:19px}#hochkant .band .p{font-size:36px;grid-row:1/3;grid-column:2}
 #hochkant .f{position:absolute;left:44px;bottom:12px;font-size:16px;opacity:1;font-weight:500}
 /* Übersicht */
 main{max-width:1500px;margin:auto;padding:28px 20px 60px}
@@ -117,6 +117,7 @@ const zeile=x=>{const zwei=Array.isArray(x.preis)&&x.preis.length>1&&x.info,kurz
  :`<div class="${kurz?'kurz':''}"><div class="z">${n}${kurz?`<span class="d neben">${e(x.info)}</span>`:''}<i></i>${p}</div>${x.info?`<div class="d drunter">${e(x.info)}</div>`:''}</div>`};
 const kat=(k,a='')=>`<h2>${e(K[k].titel)}${K[k].zusatz?`<small>${e(K[k].zusatz)}</small>`:''}</h2><div class="l" ${a}>${K[k].gerichte.map(zeile).join('')}</div>`;
 const wechsel=(l,n,f)=>l.map((x,i)=>`<div style="animation-delay:${i?i*20/n-20:0}s">${f(x)}</div>`).join('');
+const sauce=()=>M.menueSauce?`<div class="br">${e(M.menueSauce.text)} <b>${e(M.menueSauce.preis)}</b></div>`:'';
 const menue=()=>M.menue.map(m=>`<div class="r"><b>${e(m.name)}</b><span>${e(m.info)}</span><div class="p">${e(m.preis)}</div></div>`).join('');
 // Gerichte, die im Wechsel groß gezeigt werden: [id, Bild]
 const held=()=>[['schlemmerteller','schlemmer'],['gyrosteller','gyros'],['wings','wings'],['taxiteller','taxi'],['hendl','hendl']].filter(([i])=>g(i));
@@ -127,13 +128,13 @@ links:()=>{const HELD=held();return `<div class="held"><div class="w w${HELD.len
 mitte:()=>{const a=K.burger.gerichte.filter(x=>x.bild),b=K.burger.gerichte.filter(x=>!x.bild);return `<div class="kopf"><h2>Burger</h2>${im('lockup_white')}</div>
 <div class="fuenf" style="grid-template-columns:repeat(${a.length},1fr)">${a.map((x,i)=>`<div><div class="b">${im(x.bild)}${i&&i<a.length-1?dampf('left:50%;margin-left:-85px;top:-85px;width:170px'):''}</div><div class="n">${e(x.name)}</div><div class="d">${e(x.info)}</div><div class="p">${pr(x.preis)}</div></div>`).join('')}</div>
 <div class="vier">${b.map(zeile).join('')}</div>
-<div class="band"><div class="m">Mach’s zum<br>Menü</div><div class="zz">${menue()}<div class="br">${e(M.burgerExtra.text)} <b>${e(M.burgerExtra.preis)}</b></div></div>${kombi()}</div>`},
+<div class="band"><div class="m">Mach’s zum<br>Menü</div><div class="zz">${menue()}${sauce()}<div class="br">${e(M.burgerExtra.text)} <b>${e(M.burgerExtra.preis)}</b></div></div>${kombi()}</div>`},
 rechts:()=>`<div class="sp"><div class="bild">${im('hotdog','at')}${dampf('left:180px;top:-45px;width:170px')}</div>${kat('wurst')}</div>
 <div class="sp">${kat('salate','style="flex:none;gap:16px;margin-bottom:46px"')}${kat('saucen','id="saucenq"')}</div>
 <div class="sp"><div class="bild"><div class="w w4">${wechsel(['pommes','kroketten','pommes','potatoes'],4,b=>im(b))}</div>${dampf('left:180px;top:-45px;width:170px')}</div>${kat('beilagen','style="margin-bottom:34px"')}${kat('fisch','style="flex:none"')}</div><div class="f">${e(M.hinweis)}</div>`,
 hochkant:()=>`<div class="kk"><div>${['burger','fleisch','schnitzel','fisch'].map(k=>`<section>${kat(k)}</section>`).join('')}</div><div>${['chicken','wurst','beilagen','salate','saucen'].map(k=>`<section>${kat(k)}</section>`).join('')}</div></div>
 <div class="kopf">${im('logo_white')}<div class="teller"><div class="w w4">${wechsel(['schlemmer','gyros','taxi','jaeger'],4,b=>im(b))}</div>${dampf('left:110px;top:90px;width:180px')}</div></div>
-<div class="band"><div class="m">Mach’s<br>zum<br>Menü</div><div class="zz">${menue()}</div>${kombi()}<div class="f">${e(M.burgerExtra.text)} ${e(M.burgerExtra.preis)} · ${e(M.hinweis)}</div></div>`};
+<div class="band"><div class="m">Mach’s<br>zum<br>Menü</div><div class="zz">${menue()}${sauce()}</div>${kombi()}<div class="f">${e(M.burgerExtra.text)} ${e(M.burgerExtra.preis)} · ${e(M.hinweis)}</div></div>`};
 // Hochkant gibt es auch gedreht, falls der Bildschirm den Browser selbst nicht dreht
 const DREH={'hochkant-gedreht-rechts':90,'hochkant-gedreht-links':-90};
 function bau(name,box){
