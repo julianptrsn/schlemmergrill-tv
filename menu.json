@@ -1,6 +1,6 @@
 {
   "layout": 8,
-  "stand": "30.12.2026",
+  "stand": "01.01.2027",
   "hinweis": "Alle Preise in Euro. Allergene und Zusatzstoffe auf Anfrage.",
   "burgerExtra": { "text": "Burger auch mit Brioche-Bun erhältlich", "preis": "+1,00" },
   "menue": [
@@ -15,12 +15,12 @@
       { "id": "texas", "name": "Texasburger", "info": "Mit Bacon, geschmorten Zwiebeln und BBQ-Sauce", "preis": "7,50", "bild": "texas" },
       { "id": "curry", "name": "Curry Chickenburger", "info": "Mit Fire Roasted Chicken und Curry-Sauce", "preis": "8,00", "bild": "curry" },
       { "id": "frikadellenburger", "name": "Frikadellenburger", "info": "Seit über 25 Jahren unser Klassiker", "preis": "6,50" },
-      { "id": "chilicheese", "name": "Chilli-Cheese-Burger", "info": "Herzhaft und pikant", "preis": "8,00" },
+      { "id": "chilicheese", "name": "Chili-Cheese Burger", "info": "Herzhaft und pikant", "preis": "8,00" },
       { "id": "veggie", "name": "Veggie Smashburger", "info": "Die vegetarische Alternative", "preis": "8,00", "veggie": true },
       { "id": "kids", "name": "Kids Burger", "info": "Für den kleinen Hunger", "preis": "5,00" }
     ]},
     "fleisch": { "titel": "Fleischgerichte", "gerichte": [
-      { "id": "hendl", "name": "1/2 Schlemmerhendl", "info": "575 g Frischgewicht, Spitzenqualität", "preis": "6,95" },
+      { "id": "hendl", "name": "½ Schlemmerhendl", "info": "575 g Frischgewicht, Spitzenqualität", "preis": "6,95" },
       { "id": "schaschlik", "name": "Schaschlikspieß", "info": "Zart und mager mit leckerer Sauce", "preis": "5,50" },
       { "id": "pita", "name": "Gyros Pita", "info": "Griech. Fladenbrot, Salate, Dressing, Tzatziki", "preis": "7,50" },
       { "id": "frikadelle", "name": "Frikadelle", "info": "Hausmacher Art", "preis": "3,50" },
@@ -32,7 +32,7 @@
       { "id": "wiener", "name": "Schnitzel Wiener Art", "info": "Mit Zitrone", "preis": "8,00" },
       { "id": "hollandaise", "name": "Schnitzel Hollandaise", "info": "Mit Sauce Hollandaise", "preis": "9,50" },
       { "id": "jaeger", "name": "Schnitzel Jäger Art", "info": "Mit Champignonsauce", "preis": "9,50" },
-      { "id": "zigeuner", "name": "Schnitzel Zigeuner Art", "info": "Mit fruchtiger Paprikasauce", "preis": "9,50" }
+      { "id": "zigeuner", "name": "Schnitzel Paprika Art", "info": "Mit fruchtiger Paprikasauce", "preis": "9,50" }
     ]},
     "chicken": { "titel": "Chicken", "gerichte": [
       { "id": "nuggets", "name": "Chicken Nuggets", "info": "Mit Sauce nach Wahl", "preis": [["6er", "4,00"], ["9er", "5,50"]] },
@@ -58,8 +58,8 @@
     ]},
     "beilagen": { "titel": "Beilagen", "gerichte": [
       { "id": "pommes", "name": "Pommes", "preis": [["klein", "4,00"], ["groß", "6,00"]] },
-      { "id": "ccnuggets", "name": "Chilli-Cheese-Nuggets", "info": "5 Stück", "preis": "3,50" },
-      { "id": "ccpommes", "name": "Chilli-Cheese-Pommes", "info": "Mit Röstzwiebeln und Jalapeños", "preis": "6,50" },
+      { "id": "ccnuggets", "name": "Chili-Cheese-Nuggets", "info": "5 Stück", "preis": "3,50" },
+      { "id": "ccpommes", "name": "Chili-Cheese-Pommes", "info": "Mit Röstzwiebeln und Jalapeños", "preis": "6,50" },
       { "id": "kroketten", "name": "Kroketten", "info": "7 Stück", "preis": "3,00" },
       { "id": "potatoes", "name": "Texas Potatoes", "preis": "3,00" },
       { "id": "ofenkartoffel", "name": "Ofenkartoffel", "info": "Mit Tzatziki", "preis": "4,00" }
@@ -68,9 +68,9 @@
       { "id": "mayo", "name": "Schlemmer-Mayo", "preis": "1,00" },
       { "id": "ketchup", "name": "Ketchup", "preis": "1,00" },
       { "id": "remoulade", "name": "Remoulade", "preis": "1,00" },
-      { "id": "ccsauce", "name": "Chilli-Cheese-Sauce", "preis": "2,00" },
+      { "id": "ccsauce", "name": "Chili-Cheese-Sauce", "preis": "2,00" },
       { "id": "currymayo", "name": "Curry Mayonnaise", "preis": "2,00" },
-      { "id": "trueffelmayo", "name": "Trüffel Mayonnaise", "preis": "2,50" },
+      { "id": "trueffelmayo", "name": "Trüffel Mayonnaise", "preis": "2,00" },
       { "id": "ranch", "name": "Smokey Ranch Mayonnaise", "preis": "2,00" },
       { "id": "hollandaisesauce", "name": "Sauce Hollandaise", "preis": "2,00" },
       { "id": "tzatziki", "name": "Tzatziki", "preis": "2,50" }
